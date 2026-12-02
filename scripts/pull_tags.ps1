@@ -3,7 +3,7 @@
 # KEY/TOKEN local, khong deploy file nay.
 $ErrorActionPreference = 'Continue'
 $dir = "$PSScriptRoot/../public"
-$TOKEN = $env:PANCAKE_TOKEN
+$TOKEN = "$env:PANCAKE_TOKEN".Trim()
 $Days = 45
 $pages = '966474336541380','950171114848099','653403301182324','1002607506260086','868546983019187'
 

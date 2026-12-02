@@ -19,7 +19,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $base = 'https://pos.pages.fm/api/v1'
-$TOKEN = $env:PANCAKE_TOKEN
+$TOKEN = "$env:PANCAKE_TOKEN".Trim()
 
 # div = đơn vị Pancake lưu giá: THB=satang (÷100), IDR=lưu thẳng (÷1)
 $markets = @(
